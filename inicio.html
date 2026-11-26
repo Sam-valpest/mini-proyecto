@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página de inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/inicio.js" defer></script>
+</head>
+<body>
+  <main class="contenedor panel-proyectos">
+    <h1>Bienvenido</h1>
+    <h2 id="bienvenida"></h2>
+    <p>Has iniciado sesión correctamente.</p>
+    <button id="cerrarSesion" type="button">Cerrar sesión</button>
+    <section>
+      <h2>Registrar proyecto formativo</h2>
+      <p>Todos los campos son obligatorios.</p>
+      <form id="formProyecto">
+        <fieldset>
+          <legend>Identificación</legend>
+          <label>Título del proyecto<input type="text" name="titulo" required></label>
+          <label>Programa de formación<input type="text" name="programa" required></label>
+          <label>Número de ficha<input type="text" name="ficha" required></label>
+          <label>Centro de formación<input type="text" name="centro" required></label>
+          <label>Nombre del equipo<input type="text" name="equipo" required></label>
+        </fieldset>
+        <fieldset>
+          <legend>Plan de trabajo</legend>
+          <label>Problema que se busca resolver<input type="text" name="problema" required></label>
+          <label>Objetivo general<input type="text" name="objetivo" required></label>
+          <label>Población beneficiaria<input type="text" name="beneficiarios" required></label>
+          <label>Actividades principales<input type="text" name="actividades" required></label>
+          <label>Recursos necesarios<input type="text" name="recursos" required></label>
+        </fieldset>
+        <fieldset>
+          <legend>Entrega y seguimiento</legend>
+          <label>Responsable del proyecto<input type="text" name="responsable" required></label>
+          <label>Fecha de inicio<input type="date" name="inicio" required></label>
+          <label>Fecha de entrega<input type="date" name="entrega" required></label>
+          <label>Producto a entregar<input type="text" name="producto" required></label>
+          <label>Criterio de éxito<input type="text" name="criterio" required></label>
+        </fieldset>
+        <button type="submit">Guardar proyecto</button>
+      </form>
+      <p id="mensajeProyecto" role="status"></p>
+    </section>
+    <section>
+      <h2>Mis proyectos</h2>
+      <div id="registros"></div>
+    </section>
+  </main>
+</body>
+</html>
